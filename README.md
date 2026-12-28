@@ -28,3 +28,15 @@ Each problem is stored in its own directory. Open a problem folder to inspect th
 ## Author
 
 **Lavanuru Aruna** · https://github.com/aruna-31
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/aruna-31/DSA-daily-practice/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/aruna-31/DSA-daily-practice/tree/master/0125-valid-palindrome) |
+<!---LeetCode Topics End-->
