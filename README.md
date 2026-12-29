@@ -37,6 +37,7 @@ Each problem is stored in its own directory. Open a problem folder to inspect th
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aruna-31/DSA-daily-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/aruna-31/DSA-daily-practice/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aruna-31/DSA-daily-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/aruna-31/DSA-daily-practice/tree/master/0283-move-zeroes) |
 ## String
 |  |
 | ------- |
@@ -46,6 +47,7 @@ Each problem is stored in its own directory. Open a problem folder to inspect th
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aruna-31/DSA-daily-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aruna-31/DSA-daily-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/aruna-31/DSA-daily-practice/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
