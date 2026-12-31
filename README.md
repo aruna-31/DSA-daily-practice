@@ -34,6 +34,7 @@ Each problem is stored in its own directory. Open a problem folder to inspect th
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/aruna-31/DSA-daily-practice/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aruna-31/DSA-daily-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/aruna-31/DSA-daily-practice/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aruna-31/DSA-daily-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -45,6 +46,7 @@ Each problem is stored in its own directory. Open a problem folder to inspect th
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/aruna-31/DSA-daily-practice/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aruna-31/DSA-daily-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aruna-31/DSA-daily-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aruna-31/DSA-daily-practice/tree/master/0283-move-zeroes) |
@@ -52,4 +54,8 @@ Each problem is stored in its own directory. Open a problem folder to inspect th
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aruna-31/DSA-daily-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/aruna-31/DSA-daily-practice/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
